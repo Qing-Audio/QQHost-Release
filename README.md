@@ -1,4 +1,4 @@
-# QQ Host Suite 1.4.44 Stable
+# QQ Host Suite 1.5.3 Stable
 
 ## 1. 产品介绍 / About the product
 
@@ -6,14 +6,14 @@ QQ Host 是面向 DAW 混音的效果器托管机架。当一条轨道的插件�
 
 QQ Host is an effect rack for DAW mixing. When one track's plug-in chain reaches its real-time processing limit before the computer's overall CPU is fully used, insert QQ Host Bridge and let its companion background app host the effects. The DAW continues to manage the session, routing and automation; no separate mixer is required.
 
-混音时可测量负载、应用缓冲和分段方案，也可用 ▲ / ▼ 调整 buffer；录音监听可切换 LIVE。每个 Bridge 提供最多 16 个主插件槽和 2 个侧链效果器槽，并支持 Divider、预置、自动化、DAW 工程恢复、Classic / Light / Dark 界面及电平、声像和极性控制。Windows 托管原生 64 位 VST2/VST3 效果器，macOS 另支持 AUv2/AUv3 效果器。
+混音时可测量负载、应用缓冲和分段方案，也可用 ▲ / ▼ 调整 buffer；录音监听可切换 LIVE。每个 Bridge 提供最多 16 个主插件槽和 2 个侧链效果器槽，并支持 Divider、预置、自动化、DAW 工程恢复、Classic / Light / Dark / SSL 界面及电平、声像和极性控制。Windows 托管原生 64 位 VST2/VST3 效果器，macOS 另支持 AUv2/AUv3 效果器。
 
-For mixing, measure the workload and apply a buffering/stage plan, or adjust buffering with ▲ / ▼. Switch to LIVE for immediate monitoring. Each Bridge offers up to 16 main slots and two sidechain-effect slots, plus Dividers, presets, automation, project recall, Classic / Light / Dark themes, and level, pan and polarity controls. Windows hosts native 64-bit VST2/VST3 effects; macOS also hosts AUv2/AUv3 effects.
+For mixing, measure the workload and apply a buffering/stage plan, or adjust buffering with ▲ / ▼. Switch to LIVE for immediate monitoring. Each Bridge offers up to 16 main slots and two sidechain-effect slots, plus Dividers, presets, automation, project recall, Classic / Light / Dark / SSL themes, and level, pan and polarity controls. Windows hosts native 64-bit VST2/VST3 effects; macOS also hosts AUv2/AUv3 effects.
 
 ![QQ Host Bridge — historical 0.9.2 interface](https://raw.githubusercontent.com/Qing-Audio/QQHost-Release/main/assets/qq-host-0.9.2-bridge-rack.png)
 
-图示为 0.9.2 历史界面。外部硬件详见新版 Bridge 手册 14A–14G 页和 Live 手册 4A–4G 页。
-The image shows the historical 0.9.2 UI. For external hardware, see pages 14A–14G in the Bridge manual and 4A–4G in the Live manual.
+图示为 0.9.2 历史界面。外部硬件详见新版 Bridge 手册 14A–14E 页和 Live 手册 4A–4D 页。
+The image shows the historical 0.9.2 UI. For external hardware, see pages 14A–14E in the Bridge manual and 4A–4D in the Live manual.
 
 QQ Host 改变托管和调度方式，但不会改写第三方插件内部的算法。性能改善取决于插件、音频缓冲、路由和电脑配置；增加 buffer 会增加延迟，不能消除持续的处理超负荷。QQ ChainScope 是另行安装的产品，不包含在本包中。
 
@@ -27,9 +27,9 @@ Live 和 Bridge 内置可选真峰值限幅器；Windows 本机的 Agent 可在�
 
 Live and Bridge include optional true-peak limiting. On Windows, a local Agent can assist with mixing after the user pairs it; using third-party software does not grant access automatically.
 
-在 Live 中可以直接给硬件槽分配声卡发送／返回。Bridge 由 DAW 管理物理端口，请将 QQ Hardware I-O 直接放在 DAW 的专用路由轨，再与 Bridge 内的硬件槽配对。
+在 Live 中，把声卡的发送和返回口保存到硬件库，再将命名硬件插入轨道。Bridge 可把硬件插在两个软件效果器之间；若只需要一个 DAW 插槽，直接插入 QQ Hardware I-O 即可，不需要 Bridge。三者共用命名的硬件路由；Windows 的 ASIO 直连需要驱动允许共享端口。已有 DAW 配对路由可以继续使用，同一路径不要同时启用两种接法。
 
-In Live, assign interface ports to the hardware insert. In Bridge, pair the insert with QQ Hardware I-O on a dedicated DAW routing track; the DAW owns the physical ports.
+In Live, save the interface send and return ports in the Hardware Library, then insert the named device on a track. In Bridge, place it between software effects. For a single DAW insert, use QQ Hardware I-O without Bridge. All three share named hardware routes. Direct ASIO routing on Windows requires a driver that allows shared access. Existing paired DAW routes remain supported; use only one routing method for a given path.
 
 ## 2. 许可证 / License
 
@@ -39,20 +39,20 @@ QQ Host is closed-source proprietary software from Qing Audio; its product sourc
 
 ## 3. 安装包与手册 / Installers and manuals
 
-[QQ Host 1.4.44 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.4.44)
+[QQ Host 1.5.3 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.3)
 
-发布时间 / Release date: 2026-11-27. 更新前保存工程并退出使用本产品的程序。macOS 12+；Live 仅限 Windows。Save your work and close apps using the suite before upgrading. macOS 12+; Live is Windows-only.
+发布时间 / Release date: 2026-11-29. 更新前保存工程并退出使用本产品的程序。macOS 12+；Live 仅限 Windows。Save your work and close apps using the suite before upgrading. macOS 12+; Live is Windows-only.
 
 | 文件 / File | 下载 / Download |
 |---|---|
-| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.4.44.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.Suite.1.4.44.Windows.x64.Setup.exe) |
-| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.4.44.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.Suite.1.4.44.macOS.Universal.Setup.pkg) |
-| 中文安装说明 | [QQ.Host.Suite.1.4.44.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.Suite.1.4.44.Installation.Guide.Chinese.txt) |
-| English installation guide | [QQ.Host.Suite.1.4.44.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.Suite.1.4.44.Installation.Guide.English.txt) |
-| Host / Bridge 中文手册 | [QQ.Host.1.4.44.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.1.4.44.User.Manual.Chinese.pdf) |
-| Host / Bridge English manual | [QQ.Host.1.4.44.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.1.4.44.User.Manual.English.Edition.pdf) |
-| Live 独立机架中文手册 | [QQ.Host.Live.1.4.44.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.Live.1.4.44.Standalone.Rack.User.Manual.Chinese.pdf) |
-| Live standalone rack English manual | [QQ.Host.Live.1.4.44.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.4.44/QQ.Host.Live.1.4.44.Standalone.Rack.User.Manual.English.Edition.pdf) |
+| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.3.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.Suite.1.5.3.Windows.x64.Setup.exe) |
+| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.3.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.Suite.1.5.3.macOS.Universal.Setup.pkg) |
+| 中文安装说明 | [QQ.Host.Suite.1.5.3.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.Suite.1.5.3.Installation.Guide.Chinese.txt) |
+| English installation guide | [QQ.Host.Suite.1.5.3.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.Suite.1.5.3.Installation.Guide.English.txt) |
+| Host / Bridge 中文手册 | [QQ.Host.1.5.3.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.1.5.3.User.Manual.Chinese.pdf) |
+| Host / Bridge English manual | [QQ.Host.1.5.3.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.1.5.3.User.Manual.English.Edition.pdf) |
+| Live 独立机架中文手册 | [QQ.Host.Live.1.5.3.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.Live.1.5.3.Standalone.Rack.User.Manual.Chinese.pdf) |
+| Live standalone rack English manual | [QQ.Host.Live.1.5.3.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.3/QQ.Host.Live.1.5.3.Standalone.Rack.User.Manual.English.Edition.pdf) |
 
 先关闭音频软件再安装。Windows 安装包包含 Live、Host 以及 Bridge 和 Hardware I-O 两个 VST3，可选择 Live 目录。Mac 通用安装包包含 Host.app，以及 Bridge 和 Hardware I-O 的 VST3 和 AU，支持 Intel 和 Apple Silicon，不含独立 Live。两端均不安装 QQSpeaker 驱动。GitHub 自动显示的 “Source code” 压缩包只含本下载仓库的公开资料，不是安装包。
 
@@ -61,6 +61,96 @@ Quit audio applications before installation. Windows Setup installs Host, Live, 
 Windows 安装包未作 Authenticode 签名；Mac 组件为 ad-hoc 签名，安装包未获 Apple 公证。如被系统策略阻止，请联系发布者，不需要关闭系统安全保护。The Windows installer has no Authenticode signature. Mac bundles are ad-hoc signed and the installer is not notarized; if blocked, contact the publisher rather than disabling system security.
 
 ## 4. 逐版本更新 / Version history
+
+### 1.5.3 — Stable
+
+冻结画面时调增益、声像或干湿比，波形和频谱能更快响应；应用新的往返补偿后，保留的参考波形随即重新对齐。
+
+Frozen plots respond more smoothly to gain, pan and dry/wet edits. Applying new round-trip compensation realigns the held reference immediately.
+
+### 1.5.2
+
+改进 Bridge 硬件返回对齐；Live 保留传给 Bridge 的中文轨名，Light 皮肤的推子与 Bridge 对齐。
+
+Improved Bridge return alignment, preserved Unicode track names in hosted Bridges, and matched Live’s Light faders to Bridge.
+
+### 1.5.1
+
+改进硬件往返校准、可见图表的刷新和波形时窗的恢复。
+
+Revised round-trip calibration, visible plot refresh and waveform-span recall.
+
+### 1.5.0
+
+将 1.4.55 统一编号为 1.5.0；声音处理、界面和协议没有变化。
+
+Renumbered the 1.4.55 suite as 1.5.0; processing, UI and protocol were unchanged.
+
+### 1.4.55
+
+硬件库可直接测量当前接线的往返延迟；冻结时也可切换波形时窗。
+
+Measure the selected route from the hardware library and change the waveform span without releasing a held capture.
+
+### 1.4.54
+
+硬件 PAN 旋钮与读数按 B Return 排列；Live 切换皮肤后，硬件窗口同步更新。
+
+Matched the hardware PAN control and readout to B Return. Live skin changes now reach open and reopened hardware windows.
+
+### 1.4.53
+
+Live、Bridge 和独立 Hardware I-O 支持 Classic、Light、Dark、SSL；内置硬件跟随宿主皮肤，硬件库作为所属窗口打开。
+
+Four skins for Live, Bridge and Hardware I-O: Classic, Light, Dark and SSL. Embedded hardware follows its host; the library opens as an owned window.
+
+### 1.4.52
+
+Live 记住上次选择的 0.5–8 秒时窗；Bridge 和独立 I-O 各自记住 1–16 拍，新默认值不会盖过工程。
+
+Live remembers its 0.5–8 second span; Bridge and Hardware I-O remember their own 1–16 beat spans without overriding saved projects.
+
+### 1.4.51
+
+DAW 内的硬件图表跟随工程拍速，Live 保留按秒显示；硬件库支持统一保存、删除和工程恢复。
+
+DAW plots follow project tempo while Live keeps seconds. Hardware library entries support unified save, delete and project recall.
+
+### 1.4.50
+
+硬件返回采用 B Return 的波形扫描和频谱读法；DAW 停播留图，不切断监听。
+
+Hardware Return adopts B Return’s waveform sweep and spectrum readouts. Stopping the DAW holds the plots without muting monitoring.
+
+### 1.4.49
+
+三端共用硬件接线和 Send/Return 增益；Live 自动开放可用端口。已配置的物理路由自动连接，Bridge 性能测试可在播放中应用。
+
+Shared named routes and send/return trims across the suite. Live opens available ports, configured physical routes connect automatically, and Bridge can apply its performance test during playback.
+
+### 1.4.48
+
+Windows 的 Bridge 和独立 Hardware I-O 都能选择物理发送、返回口，同时兼容旧工程的配对路由。
+
+On Windows, Bridge and standalone Hardware I-O gained direct physical routing while retaining legacy paired projects.
+
+### 1.4.47
+
+增加硬件路由设置和插件搜索历史，方便找回最近使用过的搜索词。
+
+Added hardware-routing options and recent plug-in searches.
+
+### 1.4.46
+
+独立 QQ Hardware I-O 可直接作为 DAW 上的硬件效果器；原有 Bridge 配对接线仍可恢复。
+
+QQ Hardware I-O can be inserted directly on a DAW track as a hardware effect, while retaining existing paired Bridge routes.
+
+### 1.4.45
+
+Windows 恢复工程时只查找已保存的 Waves 效果，保留缺失槽，并可在不开工程时导出本地诊断报告。
+
+Windows recalls the saved Waves effects without rescanning all of WaveShell, retains missing slots and can export a local support report without opening a project.
 
 ### 1.4.44 — Stable
 
@@ -846,7 +936,5 @@ This README preserves history from 0.0.1 through 1.0.10, adding bilingual summar
 | 1.0.4 | 修复底部耗时悬停提示与频繁刷新抑制，显示可刷新的快照；不改变音频处理或宣称修复 MISS。 | Restores timing hover diagnostics with a refreshable snapshot; leaves audio processing unchanged and does not claim to fix MISS. | 2026-09-09 · 正式稳定版 / Stable |
 
 ## 5. 历史版本下载 / Previous releases
-
-[1.4.28 · 上一公开版 / Previous public release](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.4.28)
 
 [历史版本与下载 / Previous releases](https://github.com/Qing-Audio/QQHost-Release/releases)
