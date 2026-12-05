@@ -1,4 +1,4 @@
-# QQ Host Suite 1.5.8 Stable
+# QQ Host Suite 1.5.10 Stable
 
 ## 1. 产品介绍 / About the product
 
@@ -39,20 +39,20 @@ QQ Host is closed-source proprietary software from Qing Audio; its product sourc
 
 ## 3. 安装包与手册 / Installers and manuals
 
-[QQ Host 1.5.8 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.8)
+[QQ Host 1.5.10 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.10)
 
-发布时间 / Release date: 2026-12-03 (UTC+8). 更新前保存工程并退出使用本产品的程序。macOS 12+；Live 仅限 Windows。Save your work and close apps using the suite before upgrading. macOS 12+; Live is Windows-only.
+发布时间 / Release date: 2026-12-05 (UTC+8). 更新前保存工程并退出使用本产品的程序。macOS 12+；Live 仅限 Windows。Save your work and close apps using the suite before upgrading. macOS 12+; Live is Windows-only.
 
 | 文件 / File | 下载 / Download |
 |---|---|
-| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.8.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.Suite.1.5.8.Windows.x64.Setup.exe) |
-| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.8.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.Suite.1.5.8.macOS.Universal.Setup.pkg) |
-| 中文安装说明 | [QQ.Host.Suite.1.5.8.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.Suite.1.5.8.Installation.Guide.Chinese.txt) |
-| English installation guide | [QQ.Host.Suite.1.5.8.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.Suite.1.5.8.Installation.Guide.English.txt) |
-| Host / Bridge 中文手册 | [QQ.Host.1.5.4.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.1.5.4.User.Manual.Chinese.pdf) |
-| Host / Bridge English manual | [QQ.Host.1.5.4.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.1.5.4.User.Manual.English.Edition.pdf) |
-| Live 独立机架中文手册 | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf) |
-| Live standalone rack English manual | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.8/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf) |
+| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.10.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.Windows.x64.Setup.exe) |
+| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.10.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.macOS.Universal.Setup.pkg) |
+| 中文安装说明 | [QQ.Host.Suite.1.5.10.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.Installation.Guide.Chinese.txt) |
+| English installation guide | [QQ.Host.Suite.1.5.10.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.Installation.Guide.English.txt) |
+| Host / Bridge 中文手册 | [QQ.Host.1.5.4.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.1.5.4.User.Manual.Chinese.pdf) |
+| Host / Bridge English manual | [QQ.Host.1.5.4.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.1.5.4.User.Manual.English.Edition.pdf) |
+| Live 独立机架中文手册 | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf) |
+| Live standalone rack English manual | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf) |
 
 先关闭音频软件再安装。Windows 安装包包含 Live、Host 以及 Bridge 和 Hardware I-O 两个 VST3，可选择 Live 目录。Mac 通用安装包包含 Host.app，以及 Bridge 和 Hardware I-O 的 VST3 和 AU，支持 Intel 和 Apple Silicon，不含独立 Live。两端均不安装 QQSpeaker 驱动。GitHub 自动显示的 “Source code” 压缩包只含本下载仓库的公开资料，不是安装包。
 
@@ -63,6 +63,18 @@ Windows 安装包未作 Authenticode 签名；Mac 组件为 ad-hoc 签名，安�
 四本手册沿用 1.5.4 版，适用于本版。 / The four manuals retain their 1.5.4 edition and apply to this release.
 
 ## 4. 逐版本更新 / Version history
+
+### 1.5.10 — Stable
+
+修复 Windows 上首次插入 QQ Host Bridge 后窗口可能全黑的问题。
+
+Fixed a black editor window on first insertion of QQ Host Bridge on Windows.
+
+### 1.5.9
+
+在同一次宿主会话中，撤销插入 Bridge 再重做时，改进插件链、槽位顺序及参数的恢复。旧工程已经丢失的撤销记录无法补回。
+
+Improved recall of the plug-in chain, slot order and parameters when the DAW undoes and redoes inserting a Bridge in the same session. Previously lost undo history cannot be recovered.
 
 ### 1.5.8 — Stable
 
