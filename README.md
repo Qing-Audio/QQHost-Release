@@ -1,4 +1,4 @@
-# QQ Host Suite 1.5.10 Stable
+# QQ Host Suite 1.5.15 Stable
 
 ## 1. 产品介绍 / About the product
 
@@ -39,20 +39,20 @@ QQ Host is closed-source proprietary software from Qing Audio; its product sourc
 
 ## 3. 安装包与手册 / Installers and manuals
 
-[QQ Host 1.5.10 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.10)
+[QQ Host 1.5.15 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.15)
 
-发布时间 / Release date: 2026-12-05 (UTC+8). 更新前保存工程并退出使用本产品的程序。macOS 12+；Live 仅限 Windows。Save your work and close apps using the suite before upgrading. macOS 12+; Live is Windows-only.
+发布时间 / Release date: 2026-12-12 (UTC+8). 更新前保存工程并退出使用本产品的程序。macOS 12+；Live 仅限 Windows。Save your work and close apps using the suite before upgrading. macOS 12+; Live is Windows-only.
 
 | 文件 / File | 下载 / Download |
 |---|---|
-| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.10.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.Windows.x64.Setup.exe) |
-| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.10.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.macOS.Universal.Setup.pkg) |
-| 中文安装说明 | [QQ.Host.Suite.1.5.10.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.Installation.Guide.Chinese.txt) |
-| English installation guide | [QQ.Host.Suite.1.5.10.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Suite.1.5.10.Installation.Guide.English.txt) |
-| Host / Bridge 中文手册 | [QQ.Host.1.5.4.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.1.5.4.User.Manual.Chinese.pdf) |
-| Host / Bridge English manual | [QQ.Host.1.5.4.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.1.5.4.User.Manual.English.Edition.pdf) |
-| Live 独立机架中文手册 | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf) |
-| Live standalone rack English manual | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.10/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf) |
+| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.15.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.Suite.1.5.15.Windows.x64.Setup.exe) |
+| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.15.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.Suite.1.5.15.macOS.Universal.Setup.pkg) |
+| 中文安装说明 | [QQ.Host.Suite.1.5.15.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.Suite.1.5.15.Installation.Guide.Chinese.txt) |
+| English installation guide | [QQ.Host.Suite.1.5.15.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.Suite.1.5.15.Installation.Guide.English.txt) |
+| Host / Bridge 中文手册 | [QQ.Host.1.5.15.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.1.5.15.User.Manual.Chinese.pdf) |
+| Host / Bridge English manual | [QQ.Host.1.5.15.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.1.5.15.User.Manual.English.Edition.pdf) |
+| Live 独立机架中文手册 | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.Chinese.pdf) |
+| Live standalone rack English manual | [QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.15/QQ.Host.Live.1.5.4.Standalone.Rack.User.Manual.English.Edition.pdf) |
 
 先关闭音频软件再安装。Windows 安装包包含 Live、Host 以及 Bridge 和 Hardware I-O 两个 VST3，可选择 Live 目录。Mac 通用安装包包含 Host.app，以及 Bridge 和 Hardware I-O 的 VST3 和 AU，支持 Intel 和 Apple Silicon，不含独立 Live。两端均不安装 QQSpeaker 驱动。GitHub 自动显示的 “Source code” 压缩包只含本下载仓库的公开资料，不是安装包。
 
@@ -60,9 +60,45 @@ Quit audio applications before installation. Windows Setup installs Host, Live, 
 
 Windows 安装包未作 Authenticode 签名；Mac 组件为 ad-hoc 签名，安装包未获 Apple 公证。如被系统策略阻止，请联系发布者，不需要关闭系统安全保护。The Windows installer has no Authenticode signature. Mac bundles are ad-hoc signed and the installer is not notarized; if blocked, contact the publisher rather than disabling system security.
 
-四本手册沿用 1.5.4 版，适用于本版。 / The four manuals retain their 1.5.4 edition and apply to this release.
+Host / Bridge 中英文手册已更新到 1.5.15，插件护士 Multi 侧链见第 26–27 页。Live 独立机架继续使用 1.5.4 版手册。
+
+The Host / Bridge manuals are now at 1.5.15. See pages 26–27 for ChainScope Multi sidechains. The standalone Live rack retains its 1.5.4 manuals.
+
+**用插件护士触发侧链**：另行安装 QQ ChainScope（建议 1.8.37 或更高版本），在 DAW 发送轨的 A Send、B Return 或 C Mixboard 上打开 Multi Track。在接收轨的 Bridge 中点击 SC → Multi 侧链源，勾选一路或多路，分别调节电平（静音至 +24 dB）。在主链压缩器中选择 External。只用 Multi 时不用另接 DAW 侧链。原生侧链与 Multi 会相加，请勿重复发送。此功能仅用于 DAW 中的 Bridge，不适用于独立机架 Live。实际时序取决于 DAW，发送轨监听延迟可能增加。
+
+**Trigger a sidechain with ChainScope:** Install QQ ChainScope separately (1.8.37 or later recommended). Enable Multi Track on A Send, B Return or C Mixboard on the source tracks in your DAW. On the receiving track, open Bridge → SC → Multi Sources. Select one or more sources, set each level from mute to +24 dB and choose External in the main compressor. Multi needs no separate DAW send. Native and Multi signals are summed, so avoid sending the same source twice. This is a DAW Bridge feature, not a standalone Live rack feature. Timing depends on DAW scheduling and monitoring latency may increase on the source track.
 
 ## 4. 逐版本更新 / Version history
+
+### 1.5.15 — Stable
+
+切回 LIVE 时更新发送端的延迟请求，使侧链继续跟随当前播放位置。
+
+Renew the sender timing request when switching back to LIVE so the sidechain follows the current play position.
+
+### 1.5.14
+
+OFFLOAD 根据处理方案与兼容发送端协商所需提前量，移除的来源不再留在选择列表里。
+
+Negotiate sender lead for the OFFLOAD configuration and omit removed sources from the selector.
+
+### 1.5.13
+
+改进 Bridge 读取跨轨侧链的时间窗口。
+
+Improve the time window used by Bridge to receive sidechains from other tracks.
+
+### 1.5.12
+
+停止、重播或跳转后重新同步侧链订阅。
+
+Resynchronise source subscriptions after transport changes.
+
+### 1.5.11
+
+Bridge 可混合 DAW 轨道上插件护士 A/B/C 的 Multi 发送，每个来源独立勾选、独立调节音量（静音至 +24 dB）。
+
+In Bridge, select and mix individual ChainScope A/B/C Multi sends from DAW tracks, from mute to +24 dB per source.
 
 ### 1.5.10 — Stable
 
