@@ -1,4 +1,4 @@
-# QQ Host Suite 1.5.22 Stable
+# QQ Host Suite 1.5.23 Stable
 
 ## 1. 产品介绍 / About the product
 
@@ -31,6 +31,10 @@ Live and Bridge include optional true-peak limiting. On Windows, local programs 
 
 In Live, save the interface send and return ports in the Hardware Library, then insert the named device on a track. In Bridge, place it between software effects. For a single DAW insert, use QQ Hardware I-O without Bridge. All three share named hardware routes. Direct ASIO routing on Windows requires a driver that allows shared access. Existing paired DAW routes remain supported; use only one routing method for a given path.
 
+macOS 用户可在 Bridge 的「…」菜单中授权或关闭本机只读访问。只读助手随 QQ Host.app 一起安装，连接已运行的机架，不会自行启动机架。使用兼容插件时，Agent 可以按具体插槽读取已有的曲线，不能把缺少记录当作静音。
+
+On macOS, enable or revoke local read-only access from the Bridge (…) menu. The helper included in QQ Host.app connects to a running rack without launching it. An agent can request retained curves for a specific slot in a compatible plug-in. Missing history does not mean silence.
+
 ## 2. 许可证 / License
 
 QQ Host 为 Qing Audio 的闭源专有软件，产品源码不公开。本仓库仅提供公开说明、界面图片及发布成品；下载本页文件不授予源码或额外许可权利。第三方组件的许可独立适用。
@@ -39,20 +43,22 @@ QQ Host is closed-source proprietary software from Qing Audio; its product sourc
 
 ## 3. 安装包与手册 / Installers and manuals
 
-[QQ Host 1.5.22 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.22)
+[QQ Host 1.5.23 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.23)
 
-发布时间 / Release date: 2026-12-19 (UTC+8). 更新前保存工程并退出使用本产品的程序。Windows 10/11 x64 或 macOS 12 及以上。请整套升级，不要混用不同版本的插件和后台。Live 仅限 Windows。Save your work and close apps using the suite before upgrading. Use Windows 10/11 x64 or macOS 12 or later. Update the plug-ins and companion app together. Live is Windows-only.
+发布时间 / Release date: 2026-12-21 (UTC+8)
+
+更新前保存工程并退出使用本产品的程序。Windows 10/11 x64 或 macOS 12 及以上。请整套升级，不要混用不同版本的插件和后台。Live 仅限 Windows。Save your work and close apps using the suite before upgrading. Use Windows 10/11 x64 or macOS 12 or later. Update the plug-ins and companion app together. Live is Windows-only.
 
 | 文件 / File | 下载 / Download |
 |---|---|
-| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.22.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.Suite.1.5.22.Windows.x64.Setup.exe) |
-| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.22.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.Suite.1.5.22.macOS.Universal.Setup.pkg) |
-| 中文安装说明 | [QQ.Host.Suite.1.5.22.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.Suite.1.5.22.Installation.Guide.Chinese.txt) |
-| English installation guide | [QQ.Host.Suite.1.5.22.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.Suite.1.5.22.Installation.Guide.English.txt) |
-| Host / Bridge 中文手册 | [QQ.Host.1.5.19.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.1.5.19.User.Manual.Chinese.pdf) |
-| Host / Bridge English manual | [QQ.Host.1.5.19.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.1.5.19.User.Manual.English.Edition.pdf) |
-| Live 独立机架中文手册 | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf) |
-| Live standalone rack English manual | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.22/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf) |
+| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.23.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.Suite.1.5.23.Windows.x64.Setup.exe) |
+| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.23.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.Suite.1.5.23.macOS.Universal.Setup.pkg) |
+| 中文安装说明 | [QQ.Host.Suite.1.5.23.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.Suite.1.5.23.Installation.Guide.Chinese.txt) |
+| English installation guide | [QQ.Host.Suite.1.5.23.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.Suite.1.5.23.Installation.Guide.English.txt) |
+| Host / Bridge 中文手册 | [QQ.Host.1.5.19.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.1.5.19.User.Manual.Chinese.pdf) |
+| Host / Bridge English manual | [QQ.Host.1.5.19.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.1.5.19.User.Manual.English.Edition.pdf) |
+| Live 独立机架中文手册 | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf) |
+| Live standalone rack English manual | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.23/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf) |
 
 先关闭音频软件再安装。Windows 安装包包含 Live、Host 以及 Bridge 和 Hardware I-O 两个 VST3，可选择 Live 目录。Mac 通用安装包包含 Host.app，以及 Bridge 和 Hardware I-O 的 VST3 和 AU，支持 Intel 和 Apple Silicon，不含独立 Live。两端均不安装 QQSpeaker 驱动。GitHub 自动显示的 “Source code” 压缩包只含本下载仓库的公开资料，不是安装包。
 
@@ -60,9 +66,9 @@ Quit audio applications before installation. Windows Setup installs Host, Live, 
 
 Windows 安装包未作 Authenticode 签名；Mac 组件为 ad-hoc 签名，安装包未获 Apple 公证。如被系统策略阻止，请联系发布者，不需要关闭系统安全保护。The Windows installer has no Authenticode signature. Mac bundles are ad-hoc signed and the installer is not notarized; if blocked, contact the publisher rather than disabling system security.
 
-四本手册沿用 1.5.19 版。本版硬件频谱手势与实时导出见下方更新记录及安装说明。Windows 版的 `QQ Host - Agent.md` 位于 Host 和 Live 的安装目录。关闭访问时仍能查说明，不能通过离线帮助读取工程。历史曲线来自可用的缓存，不是窗口截图。
+四本手册沿用 1.5.19 版。硬件频谱手势、实时导出和 Agent 读取方法见安装说明。Windows 版的 `QQ Host - Agent.md` 位于 Host 和 Live 的安装目录。关闭访问时仍能查说明，不能通过离线帮助读取工程。历史曲线来自可用的缓存，不是窗口截图。
 
-The four manuals are the 1.5.19 editions. See the version history below and the installation guides for the new spectrum controls and real-time export. The Windows reference `QQ Host - Agent.md` is in both installation folders. The guide remains readable with access off and does not read sessions. Where available, history comes from cached data, not screenshots.
+The four manuals are the 1.5.19 editions. The installation guides cover hardware spectrum controls, real-time export and agent access. The Windows reference `QQ Host - Agent.md` is in both installation folders. The guide remains readable with access off and does not read sessions. Where available, history comes from cached data, not screenshots.
 
 **把 DAW 的声音送到直播机架（Windows）**：在 DAW 立体声总输出的最后一个推子后插槽放入 Bridge，打开「发送至 Live」。在 Live 选择一条电脑轨，输入设为 DAW，打开轨道，并在 I/O 中选好直播总线。要保持原电平，请将额外增益设为 0 dB，声像居中，不要重复接入同一声音或另加处理。一次只接收一路立体声总输出。
 
@@ -73,6 +79,12 @@ The four manuals are the 1.5.19 editions. See the version history below and the 
 **Trigger a sidechain with ChainScope:** Install QQ ChainScope separately (1.8.37 or later recommended). Enable Multi Track on A Send, B Return or C Mixboard on the source tracks in your DAW. On the receiving track, open Bridge → SC → Multi Sources. Select one or more sources, set each level from mute to +24 dB and choose External in the main compressor. Multi needs no separate DAW send. Native and Multi signals are summed, so avoid sending the same source twice. This is a DAW Bridge feature, not a standalone Live rack feature. Timing depends on DAW scheduling and monitoring latency may increase on the source track.
 
 ## 4. 逐版本更新 / Version history
+
+### 1.5.23 — Stable
+
+Bridge 和 Windows 独立机架 Live 可以按插槽读取兼容插件及硬件回送保留的图表数据。关闭窗口后若有历史可用，会标明数据状态；调参后请重播同一段再比较。Mac 版 Bridge 新增本机只读入口。
+
+Bridge and the Windows Live rack can read retained display data from compatible plug-ins and hardware returns by slot. Available history is identified even after a window closes. Replay the same passage after changing settings to compare fresh data. Bridge on macOS now offers local read-only access.
 
 ### 1.5.22 — Stable
 
