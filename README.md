@@ -1,4 +1,4 @@
-# QQ Host Suite 1.5.27 Stable
+# QQ Host Suite 1.5.28 Stable
 
 ## 1. 产品介绍 / About the product
 
@@ -43,9 +43,9 @@ QQ Host is closed-source proprietary software from Qing Audio; its product sourc
 
 ## 3. 安装包与手册 / Installers and manuals
 
-[QQ Host 1.5.27 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.27)
+[QQ Host 1.5.28 Stable](https://github.com/Qing-Audio/QQHost-Release/releases/tag/v1.5.28)
 
-发布时间 / Release date: 2027-01-01 (UTC+8)
+发布时间 / Release date: 2027-01-02 (UTC+8)
 
 更新前保存工程并退出使用本产品的程序。Windows 10/11 x64 或 macOS 12 及以上。请整套升级，不要混用不同版本的插件和后台。Live 仅限 Windows。Save your work and close apps using the suite before upgrading. Use Windows 10/11 x64 or macOS 12 or later. Update the plug-ins and companion app together. Live is Windows-only.
 
@@ -55,14 +55,14 @@ Install on the startup disk with macOS 12 or later. The package contains both Ap
 
 | 文件 / File | 下载 / Download |
 |---|---|
-| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.27.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.Suite.1.5.27.Windows.x64.Setup.exe) |
-| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.27.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.Suite.1.5.27.macOS.Universal.Setup.pkg) |
-| 中文安装说明 | [QQ.Host.Suite.1.5.27.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.Suite.1.5.27.Installation.Guide.Chinese.txt) |
-| English installation guide | [QQ.Host.Suite.1.5.27.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.Suite.1.5.27.Installation.Guide.English.txt) |
-| Host / Bridge 中文手册 | [QQ.Host.1.5.19.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.1.5.19.User.Manual.Chinese.pdf) |
-| Host / Bridge English manual | [QQ.Host.1.5.19.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.1.5.19.User.Manual.English.Edition.pdf) |
-| Live 独立机架中文手册 | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf) |
-| Live standalone rack English manual | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.27/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf) |
+| Windows x64（Host、Live、Bridge 与 Hardware I-O VST3） | [QQ.Host.Suite.1.5.28.Windows.x64.Setup.exe](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.Suite.1.5.28.Windows.x64.Setup.exe) |
+| macOS Intel / Apple Silicon（Host、Bridge 与 Hardware I-O AU/VST3） | [QQ.Host.Suite.1.5.28.macOS.Universal.Setup.pkg](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.Suite.1.5.28.macOS.Universal.Setup.pkg) |
+| 中文安装说明 | [QQ.Host.Suite.1.5.28.Installation.Guide.Chinese.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.Suite.1.5.28.Installation.Guide.Chinese.txt) |
+| English installation guide | [QQ.Host.Suite.1.5.28.Installation.Guide.English.txt](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.Suite.1.5.28.Installation.Guide.English.txt) |
+| Host / Bridge 中文手册 | [QQ.Host.1.5.19.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.1.5.19.User.Manual.Chinese.pdf) |
+| Host / Bridge English manual | [QQ.Host.1.5.19.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.1.5.19.User.Manual.English.Edition.pdf) |
+| Live 独立机架中文手册 | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.Chinese.pdf) |
+| Live standalone rack English manual | [QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf](https://github.com/Qing-Audio/QQHost-Release/releases/download/v1.5.28/QQ.Host.Live.1.5.19.Standalone.Rack.User.Manual.English.Edition.pdf) |
 
 先关闭音频软件再安装。Windows 安装包包含 Live、Host 以及 Bridge 和 Hardware I-O 两个 VST3，可选择 Live 目录。Mac 通用安装包包含 Host.app，以及 Bridge 和 Hardware I-O 的 VST3 和 AU，支持 Intel 和 Apple Silicon，不含独立 Live。两端均不安装 QQSpeaker 驱动。GitHub 自动显示的 “Source code” 压缩包只含本下载仓库的公开资料，不是安装包。
 
@@ -70,9 +70,9 @@ Quit audio applications before installation. Windows Setup installs Host, Live, 
 
 Windows 安装包未作 Authenticode 签名；Mac 组件为 ad-hoc 签名，安装包未获 Apple 公证。如被系统策略阻止，请联系发布者，不需要关闭系统安全保护。The Windows installer has no Authenticode signature. Mac bundles are ad-hoc signed and the installer is not notarized; if blocked, contact the publisher rather than disabling system security.
 
-四本手册沿用 1.5.19 版。硬件频谱手势、实时导出和 Agent 读取方法见安装说明。Windows 版的 `QQ Host - Agent.md` 位于 Host 和 Live 的安装目录。关闭访问时仍能查说明，不能通过离线帮助读取工程。历史曲线来自可用的缓存，不是窗口截图。
+四本手册沿用 1.5.19 版。硬件面板快捷键、频谱手势、实时导出和 Agent 读取方法见安装说明。Windows 版的 `QQ Host - Agent.md` 位于 Host 和 Live 的安装目录。关闭访问时仍能查说明，不能通过离线帮助读取工程。历史曲线来自可用的缓存，不是窗口截图。
 
-The four manuals are the 1.5.19 editions. The installation guides cover hardware spectrum controls, real-time export and agent access. The Windows reference `QQ Host - Agent.md` is in both installation folders. The guide remains readable with access off and does not read sessions. Where available, history comes from cached data, not screenshots.
+The four manuals are the 1.5.19 editions. The installation guides cover hardware panel shortcuts, spectrum controls, real-time export and agent access. The Windows reference `QQ Host - Agent.md` is in both installation folders. The guide remains readable with access off and does not read sessions. Where available, history comes from cached data, not screenshots.
 
 **把 DAW 的声音送到直播机架（Windows）**：在 DAW 立体声总输出的最后一个推子后插槽放入 Bridge，打开「发送至 Live」。在 Live 选择一条电脑轨，输入设为 DAW，打开轨道，并在 I/O 中选好直播总线。要保持原电平，请将额外增益设为 0 dB，声像居中，不要重复接入同一声音或另加处理。一次只接收一路立体声总输出。
 
@@ -83,6 +83,12 @@ The four manuals are the 1.5.19 editions. The installation guides cover hardware
 **Trigger a sidechain with ChainScope:** Install QQ ChainScope separately (1.8.37 or later recommended). Enable Multi Track on A Send, B Return or C Mixboard on the source tracks in your DAW. On the receiving track, open Bridge → SC → Multi Sources. Select one or more sources, set each level from mute to +24 dB and choose External in the main compressor. Multi needs no separate DAW send. Native and Multi signals are summed, so avoid sending the same source twice. This is a DAW Bridge feature, not a standalone Live rack feature. Timing depends on DAW scheduling and monitoring latency may increase on the source track.
 
 ## 4. 逐版本更新 / Version history
+
+### 1.5.28 — Stable
+
+在 QQ Hardware I-O、Bridge 和 Live 的硬件回送面板中，Ctrl+Z 撤销、Ctrl+Shift+Z 重做。一次拖动算一步，只改当前实例。按住 Shift 拖动微调，Alt 单击恢复默认值。Ctrl+S 等其他快捷键交给宿主。macOS 还可用 Command+Z、Shift+Command+Z 和 Option 单击。输入数字时优先撤销文字编辑。
+
+In the Hardware Return panel of QQ Hardware I-O, Bridge and Live, Ctrl+Z undoes an edit and Ctrl+Shift+Z redoes it. A drag counts as one step, and only the focused instance changes. Shift-drag for fine adjustment or Alt-click to reset. Other shortcuts, including Ctrl+S, stay with the host. On macOS, you can also use Command+Z, Shift+Command+Z and Option-click. In a text field, undo applies to typing first.
 
 ### 1.5.27 — Stable
 
